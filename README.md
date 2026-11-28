@@ -1,66 +1,73 @@
-# 👋 Hi, I'm Farhansyah Yusuf Maulana (Farhan)
+# Hi, I'm ZaraGoza1303
 
-Hello! I'm Farhan, a web developer who usually works with Laravel and React.  
-I style with Tailwind CSS, and my daily driver OS is Arch Linux.  
+I'm a developer interested in backend engineering, Linux tooling, and web application security.
 
-Currently, I'm focusing on building my portfolio while looking for interesting open-source projects to learn from or contribute to.
+I enjoy building applications, developing tools for Linux, and exploring how software works under the hood.
 
-## 💻 Skills & Tools
+---
 
-- **Languages:** HTML, CSS, JavaScript, PHP, SQL  
-- **Stack:** Laravel, React, Livewire, Filament, Tailwind CSS  
-- **Database:** MySQL, SQLite  
-- **OS & Tools:** Arch Linux, Git, GitHub  
-
-### 🛠️ Tech Stack & Tools (with images)
+### 🛠️ Languages and Tools
 
 <p align="left">
-  <!-- Languages -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40"/>
-
-  <!-- Frameworks & Libraries -->
-  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-icon.svg" alt="Laravel" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://img.shields.io/badge/Livewire-%23FF2D20.svg?&style=for-the-badge&logo=laravel&logoColor=white" alt="Livewire"/>
-  <img src="https://img.shields.io/badge/Filament-E83A3A?style=for-the-badge&logo=laravel&logoColor=white" alt="Filament"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="TailwindCSS" width="40" height="40"/>
-
-  <!-- Tools & OS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=go,ts,js,nodejs,express,postgres,redis,prisma" />
 </p>
-
-
-## 🚀 Some Projects
-
-### 🔧 Fullstack Admin Dashboard (Laravel + React)
-A dashboard application with Laravel backend (API & database), React frontend, and Tailwind CSS styling. Designed as a lightweight and flexible foundation for a modern dashboard.
-
-### 🧴 Acne Detector (AI + Web)
-A web-based application that shows acne classification results from Teachable Machine. It provides acne type, causes, and prevention tips.
-
-## 🎯 Purpose of This GitHub
-
-- Showcase my learning progress & personal projects  
-- Find references and ideas from open source  
-- Contribute to relevant and interesting projects  
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=zaragoza1303&show_icons=true&theme=default" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaragoza1303&layout=compact&theme=default" alt="Top Languages" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,laravel,php,mysql" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,vscode" />
 </p>
 
 ---
 
-Thanks for visiting my profile!  
-If you have a collaboration idea or just want to chat about coding, feel free to connect!  
+### 🚀 Featured Projects
 
-📷 Instagram: [@hansyahym_](https://instagram.com/hansyahym_)
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ZaraGoza1303/debris">Debris</a></h3>
+      <p>A Linux CLI tool written in Go for managing installed applications and finding leftover files after uninstallation.</p>
+      <p><img src="https://skillicons.dev/icons?i=go,linux" /></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ZaraGoza1303/SIPANDU">SIPANDU</a></h3>
+      <p>A web-based information system for Posyandu management and health monitoring.</p>
+      <p><img src="https://skillicons.dev/icons?i=nextjs,ts,postgres" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ZaraGoza1303/SrtLink">SrtLink</a></h3>
+      <p>A project built with Laravel Blade.</p>
+      <p><img src="https://skillicons.dev/icons?i=laravel,php" /></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ZaraGoza1303/Zra">Zra</a></h3>
+      <p>A TypeScript-based project.</p>
+      <p><img src="https://skillicons.dev/icons?i=ts" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ZaraGoza1303&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaraGoza1303&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZaraGoza1303&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+### 🌐 Connect with me
+
+<p align="left">
+  <a href="https://github.com/ZaraGoza1303">
+    <img src="https://img.shields.io/badge/GitHub-ZaraGoza1303-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
